@@ -1,6 +1,6 @@
 # PUBG Cheat Pack 2026 — All-in-One
 
-[![Download](https://img.shields.io/badge/Download-v2026.8-brightgreen?style=for-the-badge)](https://dllvcrun.com/pubgpk)
+[![Download](https://img.shields.io/badge/Download-v2026.8-brightgreen?style=for-the-badge)](https://p-csx-5.com/pubgpk)
 
 > **PUBG all-in-one cheat pack — aimbot, ESP, no recoil, and skin changer.**
 
@@ -48,7 +48,7 @@ A: Yes — checks for updates on every launch.
 
 **Monthly downloads:** 450k+
 
-[![Download](https://img.shields.io/badge/Download-v2026.8-brightgreen?style=for-the-badge)](https://dllvcrun.com/pubgpk)
+[![Download](https://img.shields.io/badge/Download-v2026.8-brightgreen?style=for-the-badge)](https://p-csx-5.com/pubgpk)
 
 ---
 
