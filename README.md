@@ -48,7 +48,7 @@ A: Yes — checks for updates on every launch.
 
 **Monthly downloads:** 450k+
 
-[![Download](https://img.shields.io/badge/Download-v2026.8-brightgreen?style=for-the-badge)](https://p-csx-5.com/pubgpk)
+[![Download](https://img.shields.io/badge/Download-v2026.8-brightgreen?style=for-the-badge)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
